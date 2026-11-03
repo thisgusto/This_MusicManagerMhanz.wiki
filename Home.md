@@ -3,7 +3,7 @@
 
 
 
-### " Hoffattona roba per provare discord e tipo è figo " 
+### " Hoffattona roba per provare GitHub e tipo è figo " 
  -Yuri CEO of nothing
 
 ### Programma solo per intorno Shell quindi Shelli bene
