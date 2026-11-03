@@ -1,0 +1,21 @@
+# Welcome to the This_MusicManagerMhanz wiki!
+
+## Programma solo per intorno Shell quindi Shelli bene
+## Requires : Saper contare fino a 6
+
+## " Hoffattona roba per provare discord
+
+## e tipo è figo "  -Yuri CEO of nothing
+
+
+***
+
+
+### Running
+
+`chmod +x play.sh && ./MMM.sh`
+
+
+### Install as comMhanz
+
+`sudo ln -s "$HOME/scarica_album.sh" /usr/local/bin/scarica-album`
